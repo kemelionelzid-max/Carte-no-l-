@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b3d2e"><title>Un cadeau de Noël pour toi</title>
+<style>
+:root{--red:#a91524;--green:#0b3d2e;--gold:#f4cf72;--cream:#fff8e8}
+*{box-sizing:border-box} body{margin:0;min-height:100svh;overflow:hidden;color:var(--cream);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 25%,#1d684b 0%,#0b3d2e 45%,#061e19 100%);display:grid;place-items:center}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 15% 20%,#ffffff14 0 1px,transparent 2px),radial-gradient(circle at 80% 30%,#ffffff18 0 1px,transparent 2px);background-size:90px 90px,130px 130px}
+.snow{position:fixed;inset:-10vh 0 0;pointer-events:none;z-index:2}.flake{position:absolute;top:-20px;color:#fff;font-size:var(--s);opacity:var(--o);animation:fall var(--d) linear infinite;left:var(--x);text-shadow:0 0 8px #fff}
+@keyframes fall{to{transform:translate3d(35px,115vh,0) rotate(360deg)}}
+.card{position:relative;width:min(92vw,510px);min-height:650px;padding:28px 24px 30px;border:1px solid #f4cf7280;border-radius:28px;background:linear-gradient(145deg,#0d4937ed,#08291fee);box-shadow:0 25px 90px #0009,inset 0 0 35px #f4cf7210;text-align:center;overflow:hidden}
+.card:before{content:"";position:absolute;inset:9px;border:1px solid #f4cf7240;border-radius:21px;pointer-events:none}
+.topline{color:var(--gold);letter-spacing:5px;font:600 10px Arial,sans-serif;margin:9px 0 8px}.title{font-size:clamp(36px,9vw,55px);line-height:1.05;margin:8px 0;color:#fff4d6;text-shadow:0 3px 18px #f4cf7245}.subtitle{font:12px Arial,sans-serif;letter-spacing:3px;color:#f4cf72;text-transform:uppercase}
+.scene{height:255px;position:relative;margin:10px auto 4px;display:flex;align-items:center;justify-content:center}.tree{position:relative;width:190px;height:235px;filter:drop-shadow(0 8px 12px #0008);animation:sway 4s ease-in-out infinite}.tree .tier{position:absolute;left:50%;transform:translateX(-50%);width:0;height:0;border-left:var(--w) solid transparent;border-right:var(--w) solid transparent;border-bottom:var(--h) solid #126342}.tier.one{top:22px;--w:55px;--h:78px}.tier.two{top:66px;--w:78px;--h:92px;border-bottom-color:#0f583d}.tier.three{top:115px;--w:96px;--h:100px;border-bottom-color:#0b4b36}.trunk{position:absolute;top:198px;left:84px;width:22px;height:28px;background:#754323;border-radius:2px}.star{position:absolute;top:0;left:82px;color:#ffdf79;font-size:34px;text-shadow:0 0 12px #ffd45c,0 0 28px #ffd45c;animation:twinkle 1.6s infinite alternate}.orn{position:absolute;width:10px;height:10px;border-radius:50%;background:#e8b84f;box-shadow:0 0 9px currentColor}.o1{top:90px;left:69px;color:#ffdf79}.o2{top:137px;left:119px;background:#c72c3a;color:#ff5b68}.o3{top:166px;left:55px;background:#f4d77e;color:#ffe9a8}.o4{top:120px;left:94px;background:#c72c3a;color:#ff5b68}.o5{top:183px;left:130px;background:#f4d77e;color:#ffe9a8}
+@keyframes sway{0%,100%{transform:rotate(-1deg)}50%{transform:rotate(1deg)}}@keyframes twinkle{from{transform:scale(.85);opacity:.75}to{transform:scale(1.15);opacity:1}}
+.gift{position:absolute;bottom:5px;right:calc(50% - 125px);font-size:48px;animation:bob 2s ease-in-out infinite}.gift2{position:absolute;bottom:8px;left:calc(50% - 125px);font-size:39px;animation:bob 2.4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-8px)}}
+.intro{font:14px Arial,sans-serif;color:#e8eadf;margin:8px 0 20px}.button{border:0;border-radius:999px;padding:16px 27px;background:linear-gradient(135deg,#ffe9a2,#d8a83f);color:#4b2b08;font:700 14px Arial,sans-serif;letter-spacing:.5px;box-shadow:0 7px 24px #e4b84b45;cursor:pointer;transition:transform .2s,box-shadow .2s}.button:hover{transform:translateY(-2px);box-shadow:0 10px 30px #e4b84b70}.message{display:none;opacity:0;transform:translateY(18px);transition:opacity .9s,transform .9s;margin:16px auto 0;max-width:390px}.message.show{display:block;opacity:1;transform:translateY(0)}.message h2{font-size:34px;color:var(--gold);margin:6px 0 14px}.message p{font-size:20px;line-height:1.55;margin:0 auto;color:#fff8e8}.signature{margin-top:20px;color:var(--gold);font:italic 19px Georgia,serif}.heart{color:#e85b61}.hidden{display:none!important}.footer{font:10px Arial,sans-serif;letter-spacing:2px;color:#d8c99b99;margin-top:22px}
+@media(max-height:740px){.card{min-height:0;padding:20px 20px}.scene{height:205px}.tree{transform:scale(.82)}.gift,.gift2{bottom:-4px}}
+</style></head>
+<body><div class="snow" id="snow"></div>
+<main class="card">
+ <div class="topline">✦ UNE PETITE ATTENTION POUR TOI ✦</div>
+ <div class="subtitle">La magie de Noël</div>
+ <h1 class="title">Joyeux<br>Noël !</h1>
+ <div class="scene" aria-label="Sapin de Noël décoré">
+  <div class="tree"><div class="star">★</div><div class="tier one"></div><div class="tier two"></div><div class="tier three"></div><div class="trunk"></div><i class="orn o1"></i><i class="orn o2"></i><i class="orn o3"></i><i class="orn o4"></i><i class="orn o5"></i></div>
+  <div class="gift2">🎁</div><div class="gift">🎁</div>
+ </div>
+ <p class="intro" id="intro">Un petit cadeau t'attend…</p>
+ <button class="button" id="openBtn" type="button">🎁 Ouvrir mon cadeau</button>
+ <section class="message" id="message" aria-live="polite">
+  <h2>Joyeux Noël Nelsa !</h2>
+  <p>En cette merveilleuse fête de Noël, je te souhaite tous mes meilleurs vœux.<br><strong>Joyeux Noël Nelsa !</strong></p>
+  <div class="signature">Avec affection,<br>Lionel <span class="heart">♥</span></div>
+ </section>
+ <div class="footer">QUE LA MAGIE DE NOËL T'ACCOMPAGNE</div>
+</main>
+<script>
+const snow=document.getElementById('snow');for(let i=0;i<46;i++){const f=document.createElement('span');f.className='flake';f.textContent=Math.random()>.45?'❄':'·';f.style.setProperty('--x',Math.random()*100+'%');f.style.setProperty('--s',(8+Math.random()*13)+'px');f.style.setProperty('--o',(.35+Math.random()*.6));f.style.setProperty('--d',(7+Math.random()*12)+'s');f.style.animationDelay=(-Math.random()*18)+'s';snow.appendChild(f)}
+document.getElementById('openBtn').addEventListener('click',()=>{const m=document.getElementById('message');m.style.display='block';requestAnimationFrame(()=>m.classList.add('show'));document.getElementById('intro').classList.add('hidden');document.getElementById('openBtn').classList.add('hidden');document.querySelector('.scene').style.height='185px';});
+</script></body></html>
